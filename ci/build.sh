@@ -72,7 +72,7 @@ echo "core: $core_parent@$CORE_BRANCH ${UP_SHA[CORE]:0:7} (fork ${FORK_SHA[CORE]
 
 while IFS= read -r line || [[ -n "$line" ]]; do
     read -r url branch _ <<< "${line%%#*}" || true
-    # local folders (like /root/AzerothCore/mod-temucraft) only exist on the server
+    # local folders (like a module kept outside git) only exist on the server
     [[ -z "${url:-}" || "$url" == /* ]] && continue
     [[ "$url" =~ github\.com[:/]([^/]+)/([^/]+)$ ]] || { echo "::warning::not a GitHub URL, skipped: $url"; continue; }
     fork="${BASH_REMATCH[1]}/${BASH_REMATCH[2]%.git}"

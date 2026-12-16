@@ -14,12 +14,12 @@ version of every module in `modulesList.txt`, taken from each module's original 
 The server builds from the forks, so a broken upstream change never reaches it. Results are in
 [STATUS.md](STATUS.md); a run that holds anything back fails, which sends a GitHub notification mail.
 
-`modulesList.txt` is a copy of `/root/AzerothCore/Source/modulesList.txt` on the server, kept up to date by
+`modulesList.txt` is a copy of `Source/modulesList.txt` on the server, kept up to date by
 `forkModules.sh` there. Updating the forks needs the org secret `FORK_SYNC_TOKEN`: a fine-grained token with
 **Contents** and **Workflows** read & write on the Temucraft repositories. Without it the check still runs but
 only reports.
 
-To get the tested versions onto the server: `cd /root/AzerothCore/Source && ./cloneModules.sh --pull`, then compile.
+To get the tested versions onto the server: `./cloneModules.sh --pull` in the server's `Source` folder, then compile.
 
 ## Addon data (`addon-data` workflow)
 
