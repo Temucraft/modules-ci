@@ -1,7 +1,14 @@
 > [!WARNING]
 > This repo was made using AI ([Claude](https://www.anthropic.com/claude), from [Anthropic](https://www.anthropic.com/)).
-> It was made to be used on [Linux](https://www.kernel.org/doc/html/latest/). It may work, changed or not, on other platforms, but that is untested.
-> Tested and run on: [GitHub Actions](https://docs.github.com/en/actions) `ubuntu-24.04` runners, [Bash 5.2.21](https://www.gnu.org/software/bash/manual/), [Git 2.43.0](https://git-scm.com/doc).
+>
+> It was made to be used on [Linux](https://www.kernel.org/doc/html/latest/).
+>
+> It may work, changed or not, on other platforms, but that is untested.
+>
+> Tested and run on:
+> - [GitHub Actions](https://docs.github.com/en/actions) `ubuntu-24.04` runners
+> - [Bash 5.2.21](https://www.gnu.org/software/bash/manual/)
+> - [Git 2.43.0](https://git-scm.com/doc)
 
 # modules-ci
 
