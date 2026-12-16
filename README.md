@@ -5,7 +5,7 @@
 
 # modules-ci
 
-Weekly compile check for the Temucraft AzerothCore server modules.
+Weekly compile check for the Temucraft [AzerothCore](https://www.azerothcore.org/wiki/) server modules.
 
 Every Monday (04:00 UTC, or by hand under **Actions → weekly-module-build → Run workflow**) it builds the
 latest core that `Temucraft/azerothcore-wotlk` is forked from (`Playerbot` branch) together with the latest
@@ -29,7 +29,7 @@ To get the tested versions onto the server: `./cloneModules.sh --pull` in the se
 ## Addon data (`addon-data` workflow)
 
 Daily (03:23 UTC), after every weekly build, or by hand, it builds the Temucraft world database from SQL alone: the
-core fork's `data/sql` plus every module in `modulesList.txt` (no compile, MySQL 8.4 in the runner). Then each of our
+core fork's `data/sql` plus every module in `modulesList.txt` (no compile, [MySQL](https://dev.mysql.com/doc/refman/8.0/en/) 8.4 in the runner). Then each of our
 addons makes its data from it and the changed files are committed to the addon's repository:
 
 | Addon | Generator | Data |
